@@ -11,7 +11,7 @@ I design data collection tools, track performance and engagement, and turn resul
 - Dashboards and reports for faculty, partners and leadership (Tableau, Excel)
 
 **Featured work**
-- Portfolio: mazishanu.github.io
+- Portfolio: [mazishanu.github.io](https://mazishanu.github.io)
 - Tableau dashboard: [TABLEAU LINK]
 - Mixed-methods evaluation in SPSS and MAXQDA (in progress)
 
