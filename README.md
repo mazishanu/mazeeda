@@ -12,7 +12,6 @@ I design data collection tools, track performance and engagement, and turn resul
 
 **Featured work**
 - Portfolio: [mazishanu.github.io](https://mazishanu.github.io)
-- Tableau dashboard: [TABLEAU LINK]
 - Mixed-methods evaluation in SPSS and MAXQDA (in progress)
 
 **Contact**
